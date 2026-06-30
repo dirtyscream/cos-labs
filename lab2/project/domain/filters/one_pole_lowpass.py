@@ -41,4 +41,3 @@ class OnePoleLowPassFilter(BaseFilter):
             y_prev = one_minus * float(x[n]) + alpha * y_prev
             y[n] = y_prev
         return y
-

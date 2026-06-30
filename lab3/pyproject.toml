@@ -1,0 +1,27 @@
+[tool.poetry]
+name = "lab3"
+version = "0.1.0"
+description = "Audio Signal Processing laboratory work (Clean Architecture + DDD)"
+authors = ["codex"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.11"
+numpy = "^1.26"
+scipy = "^1.13"
+librosa = "^0.10"
+soundfile = "^0.12"
+matplotlib = "^3.8"
+pandas = "^2.1"
+pesq = "^0.0.4"
+pystoi = "^0.3"
+tqdm = "^4.66"
+
+# optional – install manually if needed:
+#   pip install deepfilternet          (task 6)
+#   pip install speechmos              (DNSMOS metric)
+#   pip install nisqa                  (NISQA metric)
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
